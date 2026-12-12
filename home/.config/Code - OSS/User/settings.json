@@ -1,0 +1,7 @@
+{
+    "workbench.iconTheme": "material-icon-theme",
+    "claudeCode.preferredLocation": "panel",
+    "claudeCode.useTerminal": true,
+    "files.autoSave": "afterDelay",
+    "git.autofetch": true
+}

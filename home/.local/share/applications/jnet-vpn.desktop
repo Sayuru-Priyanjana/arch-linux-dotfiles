@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Jnet-VPN
+Comment=Toggle Jnet GlobalProtect VPN (Connect / Disconnect)
+Exec=/usr/local/bin/jnet-vpn
+Icon=network-vpn
+Terminal=false
+Type=Application
+Categories=Network;
+Keywords=vpn;jnet;globalprotect;

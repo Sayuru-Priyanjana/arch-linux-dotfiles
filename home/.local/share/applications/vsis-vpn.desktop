@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=VSIS VPN
+Comment=Toggle VSIS GlobalProtect VPN (Connect / Disconnect)
+Exec=sudo /usr/local/bin/vsis-vpn-toggle
+Icon=network-vpn
+Terminal=false
+Type=Application
+Categories=Network;VPN;

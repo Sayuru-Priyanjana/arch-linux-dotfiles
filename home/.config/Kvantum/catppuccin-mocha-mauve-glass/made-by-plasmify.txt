@@ -1,0 +1,3 @@
+Plasmify made this Kvantum theme for its glass look and replaces it when you apply a preset.
+To remove it, pick another theme in Kvantum Manager (or apply a preset without glass),
+then delete this folder.

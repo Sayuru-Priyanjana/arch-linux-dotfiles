@@ -1,0 +1,10 @@
+[Default Applications]
+x-scheme-handler/http=google-chrome.desktop
+x-scheme-handler/https=google-chrome.desktop
+text/html=google-chrome.desktop
+x-scheme-handler/web+msteams=teams-for-linux.desktop
+x-scheme-handler/claude-cli=claude-code-url-handler.desktop
+x-scheme-handler/mailto=google-chrome.desktop
+
+[Added Associations]
+x-scheme-handler/web+msteams=teams-for-linux.desktop;

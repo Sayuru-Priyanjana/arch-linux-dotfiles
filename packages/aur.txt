@@ -1,0 +1,4 @@
+google-chrome
+openshift-client-bin
+plasma6-applets-panel-colorizer
+teams-for-linux

@@ -1,0 +1,8 @@
+# Safety net: never commit secrets
+.ssh/
+.git-credentials
+.kube/
+*.pem
+*.key
+*id_rsa*
+*id_ed25519*
